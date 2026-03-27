@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/java"
+       android:icon="@mipmap/ic_launcher"
+        android:title="@string/programa_em_java" />
+    <item android:id="@+id/php"
+        android:title="@string/programa_em_php" />
+    <item android:id="@+id/c"
+        android:title="@string/programa_em_c" />
+</menu>

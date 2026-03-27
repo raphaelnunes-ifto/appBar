@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android">Android</string>
+    <string name="programa_em_java">programa em JAVA</string>
+    <string name="programa_em_php">programa em PHP</string>
+    <string name="programa_em_c">programa em C</string>
+</resources>
